@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#080909"/>
+  <circle cx="930" cy="300" r="290" fill="none" stroke="#d3ff3f" stroke-opacity=".15"/>
+  <circle cx="930" cy="300" r="220" fill="none" stroke="#d3ff3f" stroke-opacity=".2" stroke-dasharray="2 8"/>
+  <text x="78" y="116" fill="#d3ff3f" font-family="monospace" font-size="18" letter-spacing="5">DIGITAL IDENTITY / 001</text>
+  <text x="70" y="332" fill="#f3f4ed" font-family="Arial, Helvetica, sans-serif" font-size="144" font-weight="800" letter-spacing="-10">DEV</text>
+  <text x="70" y="470" fill="#f3f4ed" font-family="Arial, Helvetica, sans-serif" font-size="144" font-weight="800" letter-spacing="-10">RAJPUT</text>
+  <text x="80" y="550" fill="#a3a69e" font-family="monospace" font-size="20" letter-spacing="3">B.TECH CSE (AI) · SEMESTER 01</text>
+  <text x="930" y="350" text-anchor="middle" fill="#f3f4ed" font-family="Arial, sans-serif" font-size="180" font-weight="300">?</text>
+</svg>
