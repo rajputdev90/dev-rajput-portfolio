@@ -1,19 +1,181 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#080909" />
-    <meta name="description" content="Dev Rajput — first-semester B.Tech Computer Science and Engineering (AI) student, learning and building one project at a time." />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Dev Rajput — Learning by building" />
-    <meta property="og:description" content="A first-semester B.Tech CSE (AI) student exploring the web, software and artificial intelligence." />
-    <meta property="og:image" content="%BASE_URL%og-card.svg" />
-    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
-    <title>Dev Rajput — Learning by building</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b080a">
+  <meta name="description" content="Dev Rajput, a B.Tech Computer Science and Engineering student exploring AI and building for the web.">
+  <title>Dev Rajput — Portfolio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/dev-portrait.png" as="image">
+  <link rel="stylesheet" href="assets/portfolio.css">
+  <script type="module" src="assets/portfolio.js"></script>
+</head>
+<body>
+  <div class="frame" aria-hidden="true"></div>
+  <a class="skip" href="#work">Skip to work</a>
+  <header class="site-header">
+    <a class="mark" href="#top" aria-label="Dev Rajput, home">DR<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="sound" type="button" aria-label="Portfolio sound" aria-pressed="false" hidden>
+      <span class="sound-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="sound-label" aria-hidden="true">Sound off</span>
+    </button>
+  </header>
+
+  <main>
+    <div class="scene" id="top">
+      <section class="stage" aria-labelledby="hero-name">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="grid" aria-hidden="true"></div>
+        <div class="ascii" aria-hidden="true"><canvas></canvas></div>
+        <img class="portrait" src="assets/dev-portrait.png" alt="" width="1672" height="941" fetchpriority="high">
+        <div class="hero-content">
+          <p class="disciplines mono"><span>AI exploration</span><span class="discipline-focus">Frontend</span><span>Personal projects</span></p>
+          <div class="hero-name">
+            <h1 id="hero-name">Dev Rajput</h1>
+            <span class="scene-label mono" aria-hidden="true">[ 01 / Portfolio ]</span>
+          </div>
+          <div class="hero-action">
+            <p class="hero-taglines">
+              <span class="sr-only">I build for the web and explore AI through projects.</span>
+              <span class="tagline is-current" aria-hidden="true">I build for the web and explore AI through projects.</span>
+              <span class="tagline" aria-hidden="true">I turn ideas into things you can try in a browser.</span>
+              <span class="tagline" aria-hidden="true">I build interfaces and learn by experimenting with AI.</span>
+            </p>
+            <div class="buttons">
+              <a class="button primary" href="#work">See my work <span aria-hidden="true">↓</span></a>
+              <a class="button secondary" href="#contact"><span class="accent" aria-hidden="true">▸</span> Get in touch</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-reveal">
+          <h2>Next gen<br>AI engineering</h2>
+          <p>AI engineering student building practical software.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="work-stage">
+        <div class="work-track">
+          <div class="work-panel">
+            <div class="section-grid">
+              <div class="work-copy">
+                <p class="eyebrow mono">Selected work</p>
+                <h2 id="work-title">PocketTrack</h2>
+                <p class="lead">A personal finance tracker for students to manage expenses, budgets, and savings.</p>
+                <p class="project-detail">Open it in your browser and start tracking. It works locally without an account, with optional Supabase persistence when configured.</p>
+                <ul class="tools mono" aria-label="Technologies"><li>React</li><li>TypeScript</li><li>Vite</li><li>Supabase</li></ul>
+                <div class="buttons">
+                  <a class="button primary" href="https://pocket-track-nu.vercel.app/">Live demo <span aria-hidden="true">↗</span></a>
+                  <a class="button secondary" href="https://github.com/rajputdev90/PocketTrack">View source <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <figure class="project-figure">
+                <div class="project-image"><img src="assets/pockettrack-concept.png" alt="PocketTrack dashboard concept with spending summaries, a category chart, and recent transactions" loading="lazy" width="1672" height="941"></div>
+                <figcaption class="mono">Dashboard concept · sample data</figcaption>
+              </figure>
+            </div>
+          </div>
+          <div class="work-panel">
+            <article class="schoolify section-grid" aria-labelledby="schoolify-title">
+              <div>
+                <h2 id="schoolify-title">Schoolify</h2>
+                <p class="lead">A school portal demo that connects students, teachers, parents, and administrators.</p>
+                <p class="project-detail">Students can submit assignments and track goals. Teachers can publish materials, grade work, and record attendance. Families can explore meetings, messages, and leave requests with sample records.</p>
+                <ul class="tools mono" aria-label="Technologies"><li>Next.js</li><li>TypeScript</li></ul>
+                <div class="buttons">
+                  <a class="button primary" href="https://schoolify-demo-eight.vercel.app/" aria-label="Open the Schoolify live demo">Live demo ↗</a>
+                  <a class="button secondary" href="https://github.com/rajputdev90/schoolify-demo" aria-label="View Schoolify source on GitHub">View source ↗</a>
+                </div>
+              </div>
+              <figure class="project-figure">
+                <div class="project-image school-preview" aria-hidden="true">
+                  <div class="school-sidebar">
+                    <strong><span class="school-logo">S</span> Schoolify</strong>
+                    <ul><li>Overview</li><li>Assignments</li><li>Attendance</li><li>Messages</li></ul>
+                  </div>
+                  <div class="school-content">
+                    <div class="school-header"><strong>Student overview</strong><span>Class 10A</span></div>
+                    <div class="school-stats">
+                      <div><span>Attendance</span><strong>96%</strong></div>
+                      <div><span>Assignments due</span><strong>2</strong></div>
+                      <div><span>Learning goals</span><strong>3 / 4</strong></div>
+                    </div>
+                    <div class="school-assignments">
+                      <strong>Upcoming assignments</strong>
+                      <div><span><b>Algebra practice</b><small>Mathematics</small></span><time datetime="10-14">Oct 14</time></div>
+                      <div><span><b>Lab observations</b><small>Science</small></span><time datetime="10-16">Oct 16</time></div>
+                    </div>
+                  </div>
+                </div>
+                <figcaption class="mono">Student dashboard concept · sample data</figcaption>
+              </figure>
+            </article>
+          </div>
+          <div class="work-panel">
+            <section class="coming-soon" aria-labelledby="coming-soon-title">
+              <p class="eyebrow mono">Selected work</p>
+              <h2 id="coming-soon-title">New project<br>coming soon.</h2>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="section-grid about-grid">
+        <div>
+          <p class="eyebrow mono">About me</p>
+          <h2 id="about-title">Learning by building.</h2>
+          <p class="lead">I’m Dev, a B.Tech Computer Science &amp; Engineering student focused on AI. I learn by building small projects, then improving them as I understand the tools better.</p>
+          <a class="text-link mono" href="https://github.com/rajputdev90">Explore my GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="about-details">
+          <h3 class="mono">Where I’m at</h3>
+          <dl>
+            <div><dt>Foundations</dt><dd>HTML, CSS, Tailwind CSS</dd></div>
+            <div><dt>Learning now</dt><dd>JavaScript and Java</dd></div>
+            <div><dt>Exploring</dt><dd>Artificial intelligence</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-layout">
+        <div class="contact-copy">
+          <h2 id="contact-title">Let’s <em>talk.</em></h2>
+          <p class="lead">Have a project in mind or something you’d like to share? I’d love to hear from you.</p>
+          <a class="contact-email" href="mailto:devrajput2311@gmail.com">devrajput2311@gmail.com</a>
+        </div>
+        <a class="contact-arrow" href="mailto:devrajput2311@gmail.com" aria-label="Email Dev Rajput"><span aria-hidden="true">↗</span></a>
+        <div class="contact-wordmark">
+          <p>DEV RAJPUT</p>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+      </div>
+      <footer class="site-footer mono" role="contentinfo">
+        <span>© Dev Rajput</span>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/devrajput90/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/rajputdev90">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="page-meter mono">
+    <div><span class="timecode" aria-hidden="true">00:00:00:00</span><span class="chapter">01 / Home</span></div>
+    <span>B.Tech CSE (AI)</span>
+    <div class="progress" aria-hidden="true"><span></span></div>
+  </div>
+  <span class="cursor" aria-hidden="true"></span>
+</body>
 </html>
